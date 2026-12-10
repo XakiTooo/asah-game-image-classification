@@ -1,0 +1,15 @@
+{
+  "train": 1.0,
+  "validation": 0.8701384311140409,
+  "test": 0.8607935440484197,
+  "selected_width": 160,
+  "selection": "Fine-tuning berdasarkan peningkatan validation",
+  "validation_candidates": {
+    "96": 0.8556361198425293,
+    "160": 0.8562953472137451
+  },
+  "train_validation_gap": 0.12986156888595912,
+  "minimum_85": true,
+  "target_95": false,
+  "diagnosis": "Indikasi overfitting: gap train\u2013validation minimal 5 poin persentase."
+}
